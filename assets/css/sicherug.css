@@ -1,0 +1,83 @@
+
+
+   
+   .slider_a {
+    position: relative;
+    flex-basis: 100%;
+    margin-bottom: 24px;
+    background-color: brown;
+    width: 500px;
+    height: 300px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    overflow: hidden;
+
+    padding: 0;
+}
+
+.slider_a input[type="radio"] {
+    position: relative;
+    z-index: 2; /* Buttons rücen in den Vordergrund */
+    margin-bottom: 10px;
+}
+
+.slider_a_wrapper {
+    width: 400%;
+    max-width: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    gap: 0;
+    height: 100%;
+    z-index: 1;
+    display: flex;
+    transition: all 0.4s ease;
+}
+
+.slider_a_img {
+    width: 25%;
+    height: 100%;
+    flex-shrink: 0;     
+    object-fit: cover;
+
+    padding: 0;
+    border: none;
+    display: block;
+    object-fit: cover;
+}
+
+.slider_a input[type="radio"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border: 2px solid #ccc;
+  border-radius: 999px;
+  background-color: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.slider_a input[type="radio"]:checked {
+  width: 32px;
+  background-color: #ffcc00;
+  border-color: #ffcc00;
+}
+
+/* Verschiebt den gesamten Wrapper je nach ausgewähltem Button */
+.slider_a input[value="one"]:checked ~ .slider_a_wrapper {
+    transform: translateX(0%);
+}
+
+.slider_a input[value="two"]:checked ~ .slider_a_wrapper {
+    transform: translateX(-25%); /* Verschiebt um 1 Bildbreite nach links */
+}
+
+.slider_a input[value="three"]:checked ~ .slider_a_wrapper {
+    transform: translateX(-50%); /* Verschiebt um 2 Bildbreiten nach links */
+}
+
+.slider_a input[value="four"]:checked ~ .slider_a_wrapper {
+    transform: translateX(-75%); /* Verschiebt um 3 Bildbreiten nach links */
+}

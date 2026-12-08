@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AS Travel</title>
+    <link rel="shortcut icon" href="./assets/icons/logo.png" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/styles/standard.css" />
+    <link rel="stylesheet" href="./assets/styles/font.css" />
+    <link rel="stylesheet" href="./assets/css/blog.css" />
+    <link rel="stylesheet" href="./assets/css/slider.css" />
+    <link rel="stylesheet" href="./assets/styles/media.css"/>
+    
+  </head>
+  <body>
+    
+    <header class="header">
+      <div class="logo">
+        <img src="./assets/icons/logo.png" alt="Logo" />
+      </div>
+      <nav class="nav-bar">
+        <ul>
+          <li><a href="#highlights-section">Highlights</a></li>
+          <li><a href="#faq-section">FAQ</a></li>
+          <li><a href="#contact-section">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- 2.  -->
+    <section class="landing-section">
+      <div class="caribbean-text">
+        <h2>Caribbean</h2>
+        <p>Escape to paradise: Endless turquoise waters and white sandy beaches await you in the Caribbean.</p>
+      </div>
+      <img class="motiv" src="./assets/img/Vector 16.png" alt="verschönerung" />
+      <img class="icon" src="./assets/icons/stempel.png" alt="icon also Erkennung" />
+
+    </section>
+
+    <!--  MAIN-CONTENT -->
+    <main class="main-content">
+      <section id="highlights-section" class="content-section">
+        <h2>
+          <img src="./assets/icons/rocket_launch.png" alt="Raketen-Icon" />
+          Highlights
+        </h2>
+        <p class="section-subtitle">
+          From the vibrant cultures of Asia to the sun-drenched islands of the
+          Caribbean and the serene landscapes of Scandinavia, each destination
+          offers a distinct way to explore the world.
+        </p>
+
+        <div class="slider_a">
+          <input type="radio" name="slider" value="one" checked />
+          <input type="radio" name="slider" value="two" />
+          <input type="radio" name="slider" value="three" />
+          <input type="radio" name="slider" value="four" />
+
+          <div class="slider_a_wrapper">
+            <img class="slider_a_img img_one" src="./assets/img/beach.jpg" alt="Urlaub 1" />
+            <img class="slider_a_img img_two" src="./assets/img/beach2.jpg" alt="Urlaub 2" />
+            <img class="slider_a_img img_three" src="./assets/img/car.jpg" alt="Car" />
+            <img class="slider_a_img img_four" src="./assets/img/stux-beach.jpg" alt="Urlaub 3" />
+          </div>
+
+          <div class="slider-text-box">
+            <h3>The World’s Most Breathtaking Beaches</h3>
+            <p>
+              From powder-soft white sands to dramatic coastlines kissed by
+              turquoise waves, these beaches are more than destinations —
+              they’re feelings.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Abschnitt -->
+      <section id="faq-section" class="content-section">
+        <h2>
+          <img src="./assets/icons/live_help.png" alt="Fragezeichen-Icon" />
+          FAQ
+        </h2>
+
+        <button type="button" class="collapsible">What’s the story behind my travel blog?</button>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </div>
+
+        <button type="button" class="collapsible">How do I plan, document, and share my travels?</button>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </div>
+
+        <button type="button" class="collapsible">How can brands, companies, or fellow creators collaborate with me or get in touch?</button>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </div>
+
+        <button type="button" class="collapsible">How can readers support this blog and the work behind it?</button>
+        <div class="content">
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          </p>
+        </div>
+      </section>
+
+      <!-- Abschnitt -->
+      <section id="contact-section" class="content-section">
+        <h2>
+          <img src="./assets/icons/person_pin.png" alt="Person-Icon" />
+          Contact form
+        </h2>
+        <p>
+          Have a question or an idea to collaborate? Get in touch—I’d love to
+          hear from you and explore how we can work together.
+        </p>
+
+        <div class="container">
+          <form action="action_page.php">
+            <!-- Name & E-Mail nebeneinander -->
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">What's your name?</label>
+                <input type="text" id="fname" name="firstname" />
+              </div>
+
+              <div class="form-group">
+                <label for="lname">What's your email?</label>
+                <input type="email" id="lname" name="email" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Country</label>
+              <div class="custom-select" id="countrySelect">
+                <div class="select-selected">Australia</div>
+                <div class="select-items select-hide">
+                  <div data-value="australia" class="same-as-selected">Australia</div>
+                  <div data-value="canada">Canada</div>
+                  <div data-value="germany">Germany</div>
+                  <div data-value="uk">UK</div>
+                  <div data-value="usa">USA</div>
+                </div>
+              </div>
+              <input type="hidden" name="country" id="countryInput" value="australia" />
+            </div>
+
+            <!-- Nachricht -->
+            <div class="form-group">
+              <label for="subject">How can I help?</label>
+              <textarea id="subject" name="subject" rows="2"></textarea>
+            </div>
+
+            <!-- Datenschutz-Checkbox -->
+            <div class="checkbox-group">
+              <input type="checkbox" id="privacy" name="privacy" required />
+              <label for="privacy">
+                I've read the <a href="#">privacy policy</a> and agree to the
+                processing of my data as outlined.
+              </label>
+            </div>
+
+            <div class="button-wrapper">
+              <input type="submit" value="Send" />
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+      <footer class="footer" id="close">
+      <div class="footer-inner">
+        <!-- Linke Seite -->
+        <div class="footer-left">
+          <div class="copyriht">
+            <img src="./assets/icons/copyright.png" alt="copyright_logo" />
+            <p class="copyright-text">Travel Blog 2026</p>
+          </div>
+          <a href="./imprint.html" class="footer-link">Imprint</a>
+          <a href="#cookies" class="footer-link">Cookie Preferences</a>
+        </div>
+
+        <!-- Rechte Seite -->
+        <div class="social-icons">
+          <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/icons/Tiktok_icon 1.png" alt="tiktok_logo" />
+          </a>
+          <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/icons/youtube.png" alt="youtube_logo" />
+          </a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/icons/facebook.png" alt="facebook_logo" />
+          </a>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+            <img src="./assets/icons/Instagram_logo_2016 1.png" alt="instagram_logo" />
+          </a>
+        </div>
+      </div>
+    </footer>
+
+
+    <!-- Cookie Preferences Pop-up -->
+    <div class="cookie-overlay" id="cookies">
+      <div class="cookie-box">
+        <div class="cookie-header">
+          <h3>Cookie Preferences</h3>
+          <a href="#close" class="cookie-close">&times;</a>
+        </div>
+
+        <p class="cookie-desc">
+          We use cookies to enhance your browsing experience on our travel blog and analyze traffic. Choose which cookies you want to allow.
+        </p>
+
+        <div class="cookie-options">
+          <div class="cookie-item">
+            <div>
+              <h4>Essential Cookies</h4>
+              <p>Required for basic site functionality and saving your preferences.</p>
+            </div>
+            <span class="cookie-badge">Always active</span>
+          </div>
+
+          <div class="cookie-item">
+            <div>
+              <h4>Analytics &amp; Statistics</h4>
+              <p>Helps us understand how visitors interact with our travel stories.</p>
+            </div>
+            <label class="cookie-switch">
+              <input type="checkbox" checked />
+              <span class="cookie-slider"></span>
+            </label>
+          </div>
+
+          <div class="cookie-item">
+            <div>
+              <h4>External Media</h4>
+              <p>Allows content from platforms like YouTube, TikTok, and Instagram.</p>
+            </div>
+            <label class="cookie-switch">
+              <input type="checkbox" />
+              <span class="cookie-slider"></span>
+            </label>
+          </div>
+        </div>
+
+        <div class="cookie-actions">
+          <a href="#close" class="cookie-btn-outline">Save selection</a>
+          <a href="#close" class="cookie-btn-primary">Accept all</a>
+        </div>
+      </div>
+    </div>
+
+
+<nav class="mobile-bottom-nav">
+      <a href="#">
+        <img src="./assets/icons/home.png" alt="Home" />
+      </a>
+      <a href="#highlights-section">
+        <img src="./assets/icons/rocket.png" alt="Highlights" />
+      </a>
+      <a href="#faq-section">
+        <img src="./assets/icons/help.png" alt="FAQ" />
+      </a>
+      <a href="#contact-section">
+        <img src="./assets/icons/person.png" alt="Contact" />
+      </a>
+    </nav>
+
+   
+    <script>
+      var coll = document.getElementsByClassName("collapsible");
+      for (var i = 0; i < coll.length; i++) {
+        coll[i].addEventListener("click", function () {
+          this.classList.toggle("active");
+          var content = this.nextElementSibling;
+          if (content.style.display === "block") {
+            content.style.display = "none";
+          } else {
+            content.style.display = "block";
+          }
+        });
+      }
+
+      const customSelect = document.getElementById("countrySelect");
+      const selected = customSelect.querySelector(".select-selected");
+      const items = customSelect.querySelector(".select-items");
+      const hiddenInput = document.getElementById("countryInput");
+
+      selected.addEventListener("click", function (e) {
+        e.stopPropagation();
+        items.classList.toggle("select-hide");
+        selected.classList.toggle("select-arrow-active");
+      });
+
+      items.querySelectorAll("div").forEach(function (option) {
+        option.addEventListener("click", function () {
+          selected.textContent = this.textContent;
+          hiddenInput.value = this.getAttribute("data-value");
+          items.querySelectorAll("div").forEach((el) =>
+            el.classList.remove("same-as-selected")
+          );
+          this.classList.add("same-as-selected");
+          items.classList.add("select-hide");
+          selected.classList.remove("select-arrow-active");
+        });
+      });
+
+      document.addEventListener("click", function () {
+        items.classList.add("select-hide");
+        selected.classList.remove("select-arrow-active");
+      });
+    </script>
+  </body>
+</html>
