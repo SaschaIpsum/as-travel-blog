@@ -101,6 +101,10 @@ a {
   width: 72px;
 }
 
+.header{
+padding-inline: max(20px, calc((100% - 1440px) / 2));
+}
+
 .icon {
   position: relative;
 
@@ -548,6 +552,10 @@ input[type=submit]:hover {
   align-items: center;
   justify-content: space-between;
   color: white;
+}
+
+.footer {
+  padding-inline: max(20px, calc((100% - 1440px) / 2));
 }
 
 .footer-inner {
