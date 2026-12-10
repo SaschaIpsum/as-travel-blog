@@ -318,18 +318,16 @@ body:has(#contact-section:target) .nav-bar a[href="#contact-section"]::after {
   transition: background-color 0.2s ease;
 }
 
-.content >p{
-  font-family: 'Palanquin';
-  font-weight: 400;
-  font-size: 1rem;
-
-
-}
-
 .collapsible::after {
-  content: "\2304"; 
-  font-size: 20px;
-  line-height: 1;
+  content: ""; 
+  display: inline-block;
+  width: 24px;  
+  height: 24px;
+  flex-shrink: 0; 
+  background-image: url("../icons/arrow_forward_ios.png"); 
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
   transition: transform 0.3s ease;
 }
 
@@ -352,19 +350,29 @@ body:has(#contact-section:target) .nav-bar a[href="#contact-section"]::after {
 
 /* aufklappbare Antwort-Bereich */
 .content {
-  padding: 18px 24px;
+  padding: 0 14px 14px 14px; 
   display: none;
   overflow: hidden;
-  background-color: #fdf6dc; 
-  color: #333333;
+  background-color: #f4cc4c; 
   border-bottom-left-radius: 8px;
   border-bottom-right-radius: 8px;
-  line-height: 1.5;
 }
 
+.content > p {
+  font-family: 'Palanquin';
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #333333;
+  background-color: #ffffff; 
+  padding: 14px 16px;        
+  border-radius: 6px;        
+  margin: 0;                
+}
 .container {
   font-family: 'Palanquin';
-    font-weight: 500;
+  font-weight: 400;
+  font-size: 1rem;
   max-width: 960px;
   margin: 48px auto 0 auto;
   background-color: transparent;
