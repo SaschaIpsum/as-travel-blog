@@ -344,6 +344,37 @@
     height: 32px;
     object-fit: contain;
   }
+}
 
+@media screen and (max-width: 1280px) {
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
 
+  .landing-section {
+    position: sticky;
+    top: 0;
+    height: 515px;
+    z-index: 1;
+  }
+
+  .main-content {
+    position: relative;
+    z-index: 2;
+    margin: 0 auto;
+    background-color: #ffffff;
+  }
+
+  .footer {
+    position: relative;
+    z-index: 2;
+  }
+
+  .mobile-bottom-nav {
+    position: sticky;
+    bottom: 0;
+    z-index: 200;
+  }
 }
